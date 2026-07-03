@@ -1,0 +1,63 @@
+# Build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+*.log
+*.vs/
+
+# Visual Studio files
+.vs/
+*.vcxproj.user
+*.csproj.user
+*.suo
+*.userosscache
+*.userprefs
+
+# Rider
+.idea/
+*.sln.iml
+
+# ASP.NET Scaffolding
+wwwroot/lib/
+
+# User-specific files
+*.swp
+*.bat
+*.env
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Database
+*.mdf
+*.ldf
+
+# JetBrains Rider
+.idea/
+
+# Publish output
+publish/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local test output
+TestResults/
+
+# Auto-generated files
+.vscode/
+
+# macOS
+.DS_Store
